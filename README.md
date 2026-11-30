@@ -23,7 +23,7 @@ Last packaged on 2026-09-14.
 
 ### Output
 - **Output Dimension:** `100`
-- **Output Consistency:** `Fixed`
+- **Output Consistency:** `Variable`
 - **Interpretation:** Up to 100 PubChem neighbours above 0.7 Tanimoto similarity, ranked by closeness to the query.
 
 Below are the **Output Columns** of the model:
